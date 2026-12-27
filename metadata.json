@@ -1,0 +1,6 @@
+{
+  "name": "Factory Electrical",
+  "description": "Industrial electrical equipment fault, repair & location history tracker with Marathi, Hindi, and English auto-translation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
